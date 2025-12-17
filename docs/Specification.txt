@@ -1,0 +1,5 @@
+Read following files:
+1. PHASE2_README.md
+2. PHASE3_FINAL.md
+3. IMPLEMENTATION_STATUS.md
+4. implementation_plan.md
